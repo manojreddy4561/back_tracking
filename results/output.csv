@@ -1,0 +1,11 @@
+Algorithm,Problem,Solution,Time,Metric
+Greedy,Knapsack,"['A', 'B']",0.000009,160
+Dynamic Programming,Knapsack,B,0.000029,C
+Backtracking,Knapsack,"['B', 'C']",0.000019,220
+Branch & Bound,Knapsack,"['B', 'C']",0.000021,220
+Divide & Conquer,Knapsack,"['B', 'C']",0.000009,220
+Greedy,TSP,"[0, 1, 2, 4, 3]",0.000019,22.020939245503307
+Dynamic Programming,TSP,"[2, 4, 3, 1, 0]",0.000050,20.758545018230862
+Backtracking,TSP,"[0, 1, 3, 4, 2]",0.000043,20.758545018230862
+Branch & Bound,TSP,"[0, 1, 3, 4, 2, 0]",0.000079,20.758545018230862
+Divide & Conquer,TSP,"[0, 4, 3, 2, 1]",0.000016,23.040489582031547
